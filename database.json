@@ -16620,9 +16620,19 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (دەرگای مەدخەل)</font></div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">خانوی ژمارە &nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(132)</span></bdi>‏&nbsp;، بۆ قاتی یەکەم، بری پارە بۆ هەر دەرگایەك (27،500 دینار)، دانانی (1) دەرگا.</font></li></ul><div><font size=\"5\"><br></font></div></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(27,500 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: احمد لەتیف بێستون&nbsp; 07702007646</font></div><div><font size=\"5\"><br></font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">ئاگاداری کار</p>\n        <p class=\"name\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">احمد لەتیف</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "8784",
+          "date": "2026/12/06",
+          "work": "کاری دەرگا",
+          "homes": [
+            "82"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (دەرگای مەدخەل)</font></div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">خانوی ژمارە &nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(82)</span></bdi>‏&nbsp;، لێکردنەوە و بەستنی دەرگا&nbsp;</font></li></ul><div><font size=\"5\"><br></font></div></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(35,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: احمد لەتیف بێستون&nbsp; 07702007646</font></div><div><font size=\"5\"><br></font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">ئاگاداری کار</p>\n        <p class=\"name\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">احمد لەتیف</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "8720",
+      "lastReceiptNo": "8784",
       "works": [
         "کاری دەرگا"
       ]
@@ -21127,9 +21137,9 @@
     "کاری سەب",
     "کاری تەخطی ئەرزی"
   ],
-  "currentReceiptNo": 8784,
+  "currentReceiptNo": 8785,
   "announcement": "",
   "systemNote": "",
-  "lastUpdated": "2026-12-06T11:52:06.402Z",
+  "lastUpdated": "2026-12-06T11:57:02.732Z",
   "lastUpdatedFormatted": "2026/12/06"
 }
