@@ -22375,9 +22375,19 @@
           "homes": [],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;پسووڵەی پارە سوولفە</font><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">بری پارەی وەرگیراو پێشتر:&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(0$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">بری پارەی داواکراو بۆ وەستا:&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(3,500$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(3,500$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">هاوکار تاهیر مستەفا&nbsp; 07504786465</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">ئاگادار کار</p>\n        <p class=\"name\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">کاك هاوکار</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "8948",
+          "date": "2026/12/20",
+          "work": "کاری فلین",
+          "homes": [
+            "140"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (فلین)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانووی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(140)</span></bdi>‏، کارکردن بە گۆترە</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە:&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(2,300$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">هاوکار تاهیر مستەفا&nbsp; 07504786465</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك هاوکار</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "8767",
+      "lastReceiptNo": "8948",
       "works": [
         "کاری فلین"
       ]
@@ -22548,9 +22558,9 @@
     "کاری تەخطی ئەرزی",
     "کاشی میکانیکی"
   ],
-  "currentReceiptNo": 8948,
+  "currentReceiptNo": 8949,
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-20T07:38:08.973Z",
+  "lastUpdated": "2026-12-20T07:46:19.328Z",
   "lastUpdatedFormatted": "2026/12/20"
 }
