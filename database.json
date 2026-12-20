@@ -22447,6 +22447,11 @@
       "works": [
         "کاری مەغریبی"
       ]
+    },
+    "شاسوار فواد محمد": {
+      "receipts": [],
+      "lastReceiptNo": null,
+      "works": []
     }
   },
   "works": [
@@ -22481,6 +22486,6 @@
   "currentReceiptNo": 8941,
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-19T12:16:01.810Z",
-  "lastUpdatedFormatted": "2026/12/19"
+  "lastUpdated": "2026-12-20T06:02:14.859Z",
+  "lastUpdatedFormatted": "2026/12/20"
 }
