@@ -21491,9 +21491,21 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری&nbsp;</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئ</font><span style=\"font-size: x-large;\">ێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (محەجەر)</span><div><br></div></div><div><ul><li><font size=\"5\">خانووی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(142)</span></bdi>‏،دروستکردن،&nbsp; بری پارە ‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(460$)</span></bdi>‏&nbsp;</font></li><li><font size=\"5\">خانووی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(26)</span></bdi>‏، چاککردنەوە،&nbsp; بری پارە&nbsp;&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(115$)</span></bdi>‏&nbsp;</font></li></ul></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(575$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: زریان عادل غالب&nbsp; 07703271515</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">ئاگاداری کار</p>\n        <p class=\"name\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">وەستا زریان</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "8960",
+          "date": "2026/12/20",
+          "work": "کاری ئەلەمنیۆم",
+          "homes": [
+            "24",
+            "19",
+            "86"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری&nbsp;</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئ</font><span style=\"font-size: x-large;\">ێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (پەنجەرە)</span><div><div><font size=\"5\"><br></font></div><div><span style=\"font-size: x-large;\">&nbsp;کارکردن بە گۆترە</span></div></div></div><div><ul><li><font size=\"5\">خانووی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(24)</span></bdi>‏، دروستکردن، بری پارە ‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(220$)</span></bdi>‏&nbsp;</font></li><li><font size=\"5\">خانووی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(19)</span></bdi>‏، چاککردن، بری پارە ‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(40$)</span></bdi>‏&nbsp;</font></li><li><font size=\"5\">خانووی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(86)</span></bdi>‏، گۆرینی ئەلەمنیۆم ،بری پارە&nbsp;&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(65$)</span></bdi>‏&nbsp;</font></li><li></li></ul></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏&nbsp;&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(325$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: زریان عادل غالب&nbsp; 07703271515</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا زریان</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "8911",
+      "lastReceiptNo": "8960",
       "works": [
         "کاری ئەلەمنیۆم"
       ]
@@ -22634,7 +22646,7 @@
     "کاری تەخطی ئەرزی",
     "کاشی میکانیکی"
   ],
-  "currentReceiptNo": 8960,
+  "currentReceiptNo": 8961,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -22663,6 +22675,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-20T08:42:52.642Z",
+  "lastUpdated": "2026-12-20T11:16:35.291Z",
   "lastUpdatedFormatted": "2026/12/20"
 }
