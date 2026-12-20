@@ -22619,7 +22619,9 @@
     "بکر صدیق صابر": {
       "receipts": [],
       "lastReceiptNo": null,
-      "works": []
+      "works": [
+        "کاری شتایگەر"
+      ]
     }
   },
   "works": [
@@ -22680,6 +22682,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-20T12:22:10.187Z",
+  "lastUpdated": "2026-12-20T12:22:27.653Z",
   "lastUpdatedFormatted": "2026/12/20"
 }
