@@ -22385,9 +22385,19 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (فلین)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانووی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(140)</span></bdi>‏، کارکردن بە گۆترە</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە:&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(2,300$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">هاوکار تاهیر مستەفا&nbsp; 07504786465</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك هاوکار</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "8949",
+          "date": "2026/12/20",
+          "work": "کاری فلین",
+          "homes": [
+            "167"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (فلین)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانووی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(167)</span></bdi>‏، کارکردن بە گۆترە</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە:&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(2,300$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">هاوکار تاهیر مستەفا&nbsp; 07504786465</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك هاوکار</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "8948",
+      "lastReceiptNo": "8949",
       "works": [
         "کاری فلین"
       ]
@@ -22558,9 +22568,9 @@
     "کاری تەخطی ئەرزی",
     "کاشی میکانیکی"
   ],
-  "currentReceiptNo": 8949,
+  "currentReceiptNo": 8950,
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-20T07:46:19.328Z",
+  "lastUpdated": "2026-12-20T07:46:35.864Z",
   "lastUpdatedFormatted": "2026/12/20"
 }
