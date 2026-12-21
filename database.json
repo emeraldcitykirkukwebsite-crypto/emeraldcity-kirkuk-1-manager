@@ -7860,9 +7860,19 @@
           "homes": [],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;پسووڵەی پارە وەرگرتن بە سولفە</font><br><div><br></div><div><br></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">بری پارەی وەرگیراو پێشتر: ‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(10,400,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">بری پارەی داواکراو بۆ وەستا: ‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,000,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">کۆی گشتی بری پارەی وەرگیراو: ‏ ‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(11,400,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: احمد فيصل رشید&nbsp; &nbsp; 07507650854</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">ئاگاداری کار</p>\n        <p class=\"name\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">وەستا ئەحمەد</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "8970",
+          "date": "2026/12/21",
+          "work": "کاری کاشی",
+          "homes": [
+            "158"
+          ],
+          "html": "<div><div><font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکوو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کارە (کاشی ئەرزی).</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانوی ژمارە ‏ ‏ ‏<bdi dir=\"ltr\"><span class=\"home\">(158)</span></bdi>‏، (276م)، مەتری بە (7،000 دینار)، بری پارە&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,932,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">(20) پایە، پایەی بە (20،000 دینار)، بری پارە&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(400,000 دینار)</span></bdi>‏&nbsp;</font></div><div><br></div><div><font size=\"5\">کۆی گشتی بڕی پارە:&nbsp;&nbsp;‏ ‏ ‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(2,332,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: احمد فيصل رشید&nbsp; &nbsp; 07507650854</font></div><div><br></div></div></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا ئەحمەد</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "8900",
+      "lastReceiptNo": "8970",
       "works": [
         "کاری کاشی"
       ]
@@ -8175,16 +8185,6 @@
           "homes": [],
           "html": "<div><font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;پسووڵەی پارە وەرگرتن بە سولفە</font><br><div><font size=\"5\"><br></font></div><div><br></div><div><br></div><div><br></div></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">بری پارەی وەرگیراو :&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(5,000,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">بری پارەی داواکراو بۆ وەستا:‏&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,000,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">کۆی گشتی بڕی پارە:&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(6,000,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">ناو: کەریم عبدالوهاب محمد&nbsp; &nbsp;(07517789612)‏&nbsp;</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">ئاگاداری کارەکە</p>\n        <p class=\"name\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">وەستا کەریم</p>\n    </div>\n                \n                \n                \n            "
-        },
-        {
-          "no": "8968",
-          "date": "2026/12/21",
-          "work": "کارە کاشی",
-          "homes": [
-            "155"
-          ],
-          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکوو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (کاشی ئەرزی)</font></div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">&nbsp;خانوی ژمارە &nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(155)</span></bdi>‏&nbsp;‏</font></li><li><font size=\"5\">60سم * 60سم، (72م)، مەتری بە (6،000 دینار)، بری پارە ‏ ‏<bdi dir=\"rtl\"><span class=\"money-counting\">(432,000 دینار)</span></bdi>‏&nbsp;</font></li><li><font size=\"5\">80سم * 80سم، (323م)، مەتری بە (7،000 دینار)، بری پارە ‏ ‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(2,261,000 دینار)</span></bdi>‏&nbsp;</font></li><li><font size=\"5\">(20) پایە، پایەی بە (20،000 دینار)، بری پارە&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(400,000 دینار)</span></bdi>‏&nbsp;</font></li></ul><div><font size=\"5\"><br></font></div></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بڕی پارە: ‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(3,093,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: کەریم عبدالوهاب محمد (07517789612)‏</font></div><div><font size=\"5\">زەرعە لەلایەن ئەندازیار کەیوان کراوە</font></div>",
-          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا کەریم</p>\n    </div>\n                \n                \n                \n            "
         },
         {
           "no": "8969",
@@ -22731,7 +22731,7 @@
     "کاری تەخطی ئەرزی",
     "کاشی میکانیکی"
   ],
-  "currentReceiptNo": 8970,
+  "currentReceiptNo": 8971,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -22770,10 +22770,24 @@
       "deleteNote": "دراندم، ئەندازیار کەیوانم تیا زیاد کرد",
       "deletedAt": "2026-12-21T10:22:02.286Z",
       "deletedDate": "2026/12/21"
+    },
+    {
+      "person": "کەریم عبدالوهاب محمد",
+      "no": "8968",
+      "date": "2026/12/21",
+      "work": "کارە کاشی",
+      "homes": [
+        "155"
+      ],
+      "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکوو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (کاشی ئەرزی)</font></div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">&nbsp;خانوی ژمارە &nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(155)</span></bdi>‏&nbsp;‏</font></li><li><font size=\"5\">60سم * 60سم، (72م)، مەتری بە (6،000 دینار)، بری پارە ‏ ‏<bdi dir=\"rtl\"><span class=\"money-counting\">(432,000 دینار)</span></bdi>‏&nbsp;</font></li><li><font size=\"5\">80سم * 80سم، (323م)، مەتری بە (7،000 دینار)، بری پارە ‏ ‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(2,261,000 دینار)</span></bdi>‏&nbsp;</font></li><li><font size=\"5\">(20) پایە، پایەی بە (20،000 دینار)، بری پارە&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(400,000 دینار)</span></bdi>‏&nbsp;</font></li></ul><div><font size=\"5\"><br></font></div></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بڕی پارە: ‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(3,093,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: کەریم عبدالوهاب محمد (07517789612)‏</font></div><div><font size=\"5\">زەرعە لەلایەن ئەندازیار کەیوان کراوە</font></div>",
+      "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا کەریم</p>\n    </div>\n                \n                \n                \n            ",
+      "deleteNote": "دراندم، کاشی گۆرا بۆ 120سم * 60سم",
+      "deletedAt": "2026-12-21T10:24:29.399Z",
+      "deletedDate": "2026/12/21"
     }
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-21T10:23:56.700Z",
+  "lastUpdated": "2026-12-21T10:27:17.509Z",
   "lastUpdatedFormatted": "2026/12/21"
 }
