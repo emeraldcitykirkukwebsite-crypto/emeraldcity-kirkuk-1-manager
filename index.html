@@ -275,7 +275,7 @@
             </div>
 
             <!-- Stats Bar -->
-            <div class="grid grid-cols-3 gap-2 mt-3 pt-3 border-t border-slate-700/60 text-center">
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 pt-3 border-t border-slate-700/60 text-center">
                 <div class="bg-slate-950/40 p-1.5 rounded-lg border border-slate-800">
                     <span class="text-[11px] text-slate-400 block">کۆی وەسڵەکان</span>
                     <span id="stat-total-receipts" class="text-sm sm:text-base font-bold text-amber-400">0</span>
@@ -288,12 +288,16 @@
                     <span class="text-[11px] text-slate-400 block">خانوەکان</span>
                     <span id="stat-total-houses" class="text-sm sm:text-base font-bold text-sky-400">0</span>
                 </div>
+                <div class="bg-slate-950/40 p-1.5 rounded-lg border border-red-900/50">
+                    <span class="text-[11px] text-red-300/80 block">وەسڵە سڕاوەکان</span>
+                    <span id="stat-total-deleted" class="text-sm sm:text-base font-bold text-red-400">0</span>
+                </div>
             </div>
         </div>
     </header>
 
     <!-- NAVIGATION TABS -->
-    <nav class="w-full max-w-6xl flex justify-center gap-2 sm:gap-4 mb-4">
+    <nav class="w-full max-w-6xl flex flex-wrap justify-center gap-2 sm:gap-4 mb-4">
         <button id="tab-advanced-btn" onclick="switchTab('advanced')"
             class="nav-tab active flex-1 sm:flex-initial px-4 py-2 sm:px-8 sm:py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-slate-800 hover:bg-slate-700 transition flex items-center justify-center gap-2">
             <span>🔍</span>
@@ -303,6 +307,12 @@
             class="nav-tab flex-1 sm:flex-initial px-4 py-2 sm:px-8 sm:py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-slate-800 hover:bg-slate-700 transition flex items-center justify-center gap-2">
             <span>📁</span>
             <span>فۆڵدەری خانوو و ناوەکان</span>
+        </button>
+        <button id="tab-deleted-btn" onclick="switchTab('deleted')"
+            class="nav-tab flex-1 sm:flex-initial px-4 py-2 sm:px-8 sm:py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-slate-800 hover:bg-slate-700 border border-red-900/40 transition flex items-center justify-center gap-2">
+            <span>🗑️</span>
+            <span>وەسڵە سڕاوەکان</span>
+            <span id="deleted-tab-count" class="bg-red-900/60 text-red-200 text-[10px] px-1.5 py-0.5 rounded-full">0</span>
         </button>
     </nav>
 
@@ -452,6 +462,30 @@
                 </div>
             </section>
 
+            <!-- TAB 3: DELETED RECEIPTS ARCHIVE (View-Only for Managers) -->
+            <section id="section-deleted-controls"
+                class="hidden bg-slate-800/90 border border-red-900/60 rounded-2xl p-4 shadow-xl flex flex-col gap-3">
+                <div class="flex items-center justify-between border-b border-slate-700 pb-2.5">
+                    <h2 class="text-red-400 font-bold text-sm sm:text-base flex items-center gap-2">
+                        <span>🗑️</span>
+                        <span>ئەرشیفی وەسڵە سڕاوەکان</span>
+                    </h2>
+                    <span id="deleted-count-label" class="text-[11px] text-red-300/80">0 وەسڵ</span>
+                </div>
+
+                <div>
+                    <label for="search-deleted-receipts" class="text-xs text-slate-300 block mb-1 font-medium">گەڕان لە وەسڵە سڕاوەکان:</label>
+                    <input type="text" id="search-deleted-receipts" oninput="renderDeletedReceiptsList()"
+                        placeholder="ناو، ژمارەی وەسڵ، کار، یان هۆکاری سڕینەوە..."
+                        class="w-full bg-slate-900 border border-slate-600 rounded-xl px-3 py-2 text-xs sm:text-sm text-white placeholder-slate-500 outline-none focus:border-red-500 transition">
+                </div>
+
+                <div id="deleted-list-container"
+                    class="space-y-2 max-h-[340px] overflow-y-auto pr-1">
+                    <!-- Populated dynamically -->
+                </div>
+            </section>
+
         </aside>
 
         <!-- RECEIPT PAPER DISPLAY AREA -->
@@ -481,6 +515,20 @@
 
                     <!-- Active Receipt Paper View -->
                     <div id="receipt-active-view" class="hidden">
+
+                        <!-- Deleted Receipt Banner (shown only when viewing an archived deleted receipt) -->
+                        <div id="render-deleted-banner"
+                            class="hidden mb-3 rounded-lg border-2 border-dashed border-red-600 bg-red-50 px-3 py-2.5 text-red-900"
+                            style="direction: rtl; text-align: right;">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                                <span class="text-xs sm:text-sm font-extrabold text-red-700">🗑️ وەسڵی سڕاوە (DELETED RECEIPT)</span>
+                                <span id="render-deleted-date" class="text-[11px] font-mono text-red-700 bg-red-100 px-2 py-0.5 rounded"></span>
+                            </div>
+                            <p id="render-deleted-meta" class="text-[11px] text-slate-700 mb-1"></p>
+                            <p class="text-xs sm:text-sm text-slate-900 font-medium break-words">
+                                <strong>هۆکاری سڕینەوە:</strong> <span id="render-deleted-note"></span>
+                            </p>
+                        </div>
 
                         <!-- Top Header Paper -->
                         <div class="paper-header">
@@ -538,11 +586,28 @@
     <!-- CORE JAVASCRIPT LOGIC -->
     <script>
         // Global State
-        let dbData = { persons: {}, works: [], currentReceiptNo: 7050 };
+        let dbData = { persons: {}, works: [], currentReceiptNo: 7050, deletedReceipts: [] };
         let currentFilteredReceipts = [];
         let currentReceiptIndex = 0;
         let selectedPersonName = '';
         let activeTab = 'advanced';
+        let activeDeletedIndex = -1;
+
+        function escapeHtml(value) {
+            return String(value ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function getDeletedReceiptsArray() {
+            if (Array.isArray(dbData.deletedReceipts)) return dbData.deletedReceipts;
+            if (Array.isArray(dbData.deleted)) return dbData.deleted;
+            if (Array.isArray(dbData.delete)) return dbData.delete;
+            return [];
+        }
 
         // Hierarchy Explorer State: 'houses' -> 'persons' -> 'works' -> 'receipts'
         let explorerState = {
@@ -562,16 +627,29 @@
 
         async function loadDatabase() {
             const lastUpdateTag = document.getElementById('last-update-tag');
+            const badgeStatus = document.getElementById('badge-live-status');
             lastUpdateTag.innerText = 'چاوەڕێبە...';
 
             try {
                 const res = await fetch('database.json?t=' + new Date().getTime());
                 if (!res.ok) throw new Error('HTTP ' + res.status);
-                dbData = await res.json();
+                const parsed = await res.json();
+                if (!parsed || typeof parsed !== 'object') {
+                    throw new Error('Invalid database.json format');
+                }
+                dbData = parsed;
+                if (badgeStatus) {
+                    badgeStatus.className = 'bg-emerald-600/30 text-emerald-400 text-xs px-2 py-0.5 rounded border border-emerald-500/30';
+                    badgeStatus.innerText = '● سیستەم چالاکە';
+                }
                 onDatabaseLoaded();
             } catch (err) {
                 console.warn('Could not auto-fetch database.json:', err);
                 lastUpdateTag.innerText = 'نەدۆزرایەوە';
+                if (badgeStatus) {
+                    badgeStatus.className = 'bg-red-600/30 text-red-300 text-xs px-2 py-0.5 rounded border border-red-500/30';
+                    badgeStatus.innerText = '● پەیوەندی نییە';
+                }
                 document.getElementById('system-note').innerText = 'فایلی database.json لە ناو ڕیپۆزیتۆری نەدۆزرایەوە. تکایە لە ڕێگەی پڕۆگرامەکەوە فایلی database.json بنێرە.';
             }
         }
@@ -581,7 +659,7 @@
         }
 
         function onDatabaseLoaded() {
-            if (!dbData.persons) dbData.persons = {};
+            if (!dbData.persons || typeof dbData.persons !== 'object') dbData.persons = {};
 
             // 1. Process Announcement / Note
             const noteEl = document.getElementById('system-note');
@@ -589,6 +667,8 @@
                 noteEl.innerText = dbData.announcement;
             } else if (dbData.systemNote && String(dbData.systemNote).trim()) {
                 noteEl.innerText = dbData.systemNote;
+            } else {
+                noteEl.innerText = 'بەخێربێن بۆ سیستەمی بینینی وەسڵەکانی Emerald City. زانیارییەکان ڕاستەوخۆ لە database.json دەخوێندرێنەوە.';
             }
 
             // 2. Process Last Update Date
@@ -596,8 +676,8 @@
             if (!lastUpdate) {
                 let maxDate = '';
                 Object.values(dbData.persons).forEach(p => {
-                    (p.receipts || []).forEach(r => {
-                        if (r.date && r.date > maxDate) maxDate = r.date;
+                    ((p && p.receipts) || []).forEach(r => {
+                        if (r && r.date && r.date > maxDate) maxDate = r.date;
                     });
                 });
                 lastUpdate = maxDate || 'بەردەست نییە';
@@ -610,48 +690,83 @@
             // 4. Populate Dropdowns & Views
             populatePersonsDropdown();
             renderExplorerCurrentLevel();
+            renderDeletedReceiptsList();
 
-            // Auto-select first person if available
+            // Reset selected person cleanly if removed during reload
+            if (selectedPersonName && !dbData.persons[selectedPersonName]) {
+                selectedPersonName = '';
+            }
+
+            // Auto-select first person if available (when not viewing deleted tab)
             const personNames = Object.keys(dbData.persons);
             if (personNames.length > 0 && !selectedPersonName) {
                 const sorted = personNames.sort((a, b) => a.localeCompare(b));
                 selectPerson(sorted[0]);
+            } else if (personNames.length === 0 && activeTab !== 'deleted') {
+                clearReceiptPaper();
             }
         }
 
-        // --- MONEY SUMMATION LOGIC: Blue money priority, green fallback ---
+        // --- MONEY SUMMATION LOGIC: Blue money priority, green fallback (with malformed guard) ---
+        function parseValidMoneyText(rawText) {
+            if (!rawText) return null;
+            const cleaned = rawText
+                .replace(/<[^>]+>/g, '')
+                .replace(/&nbsp;/gi, ' ')
+                .replace(/[\u200B-\u200F\u202A-\u202E\u2066-\u2069\uFEFF]/g, '')
+                .replace(/\u00A0/g, ' ')
+                .trim();
+            if (!cleaned) return null;
+
+            const numPart = '(\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.(\\d+))?';
+            const iqdMatch = cleaned.match(new RegExp(`^\\(\\s*${numPart}\\s*(?:دینار|دينار|IQD)\\s*\\)$`, 'i'));
+            if (iqdMatch) {
+                const val = parseFloat(iqdMatch[1].replace(/,/g, '') + (iqdMatch[2] ? '.' + iqdMatch[2] : ''));
+                return isNaN(val) ? null : val;
+            }
+            const usdMatch = cleaned.match(new RegExp(`^\\(\\s*${numPart}\\s*(?:\\$|USD)\\s*\\)$`, 'i'))
+                || cleaned.match(new RegExp(`^\\(\\s*(?:\\$|USD)\\s*${numPart}\\s*\\)$`, 'i'));
+            if (usdMatch) {
+                const val = parseFloat(usdMatch[1].replace(/,/g, '') + (usdMatch[2] ? '.' + usdMatch[2] : ''));
+                return isNaN(val) ? null : val;
+            }
+            return null;
+        }
+
         function calculateReceiptMoney(htmlStr) {
             if (!htmlStr) return 0;
 
             // 1. Check for blue money (.total-money-counted)
-            const blueRegex = /class=["'][^"']*total-money-counted[^"']*["'][^>]*>\(([\d,.]+)/gi;
+            const blueRegex = /class=["'][^"']*total-money-counted[^"']*["'][^>]*>([\s\S]*?)<\/span>/gi;
             let blueTotal = 0;
             let hasBlue = false;
             let match;
             while ((match = blueRegex.exec(htmlStr)) !== null) {
-                hasBlue = true;
-                const val = parseFloat(match[1].replace(/,/g, ''));
-                if (!isNaN(val)) blueTotal += val;
+                const val = parseValidMoneyText(match[1]);
+                if (val !== null) {
+                    hasBlue = true;
+                    blueTotal += val;
+                }
             }
-            if (hasBlue) return blueTotal;
+            if (hasBlue) return Math.round(blueTotal * 100) / 100;
 
-            // 2. If no blue money found on this receipt, sum all green money (.money-counting)
-            const greenRegex = /class=["'][^"']*money-counting[^"']*["'][^>]*>\(([\d,.]+)/gi;
+            // 2. If no blue money found on this receipt, sum all valid green money (.money-counting)
+            const greenRegex = /class=["'][^"']*money-counting[^"']*["'][^>]*>([\s\S]*?)<\/span>/gi;
             let greenTotal = 0;
             while ((match = greenRegex.exec(htmlStr)) !== null) {
-                const val = parseFloat(match[1].replace(/,/g, ''));
-                if (!isNaN(val)) greenTotal += val;
+                const val = parseValidMoneyText(match[1]);
+                if (val !== null) greenTotal += val;
             }
-            return greenTotal;
+            return Math.round(greenTotal * 100) / 100;
         }
 
         function calculateContractorTotalMoney(receipts) {
             if (!receipts || receipts.length === 0) return 0;
             let sum = 0;
             receipts.forEach(r => {
-                sum += calculateReceiptMoney(r.html || '');
+                sum += calculateReceiptMoney((r && r.html) || '');
             });
-            return sum;
+            return Math.round(sum * 100) / 100;
         }
 
         // --- TAB SWITCHER ---
@@ -659,8 +774,15 @@
             activeTab = tab;
             document.getElementById('tab-advanced-btn').classList.toggle('active', tab === 'advanced');
             document.getElementById('tab-explorer-btn').classList.toggle('active', tab === 'explorer');
+            const deletedBtn = document.getElementById('tab-deleted-btn');
+            if (deletedBtn) deletedBtn.classList.toggle('active', tab === 'deleted');
             document.getElementById('section-advanced-controls').classList.toggle('hidden', tab !== 'advanced');
             document.getElementById('section-explorer-controls').classList.toggle('hidden', tab !== 'explorer');
+            const deletedSection = document.getElementById('section-deleted-controls');
+            if (deletedSection) deletedSection.classList.toggle('hidden', tab !== 'deleted');
+            if (tab === 'deleted') {
+                renderDeletedReceiptsList();
+            }
         }
 
         // --- ADVANCED LAYOUT LOGIC ---
@@ -817,6 +939,15 @@
             document.getElementById('receipt-empty-state').classList.add('hidden');
             document.getElementById('receipt-active-view').classList.remove('hidden');
 
+            // Hide deleted banner for active receipts
+            const delBanner = document.getElementById('render-deleted-banner');
+            if (delBanner) delBanner.classList.add('hidden');
+            const previewTag = document.getElementById('preview-mode-tag');
+            if (previewTag) {
+                previewTag.innerText = 'تەنها بینین';
+                previewTag.className = 'text-slate-500';
+            }
+
             document.getElementById('render-date').innerText = `التاريخ: ${receipt.date || ''}`;
             document.getElementById('render-receipt-no').innerText = receipt.no || '';
 
@@ -840,6 +971,120 @@
         function clearReceiptPaper() {
             document.getElementById('receipt-empty-state').classList.remove('hidden');
             document.getElementById('receipt-active-view').classList.add('hidden');
+            const delBanner = document.getElementById('render-deleted-banner');
+            if (delBanner) delBanner.classList.add('hidden');
+        }
+
+        // --- TAB 3: DELETED RECEIPTS ARCHIVE ---
+        function renderDeletedReceiptsList() {
+            const listEl = document.getElementById('deleted-list-container');
+            const countLabel = document.getElementById('deleted-count-label');
+            const searchEl = document.getElementById('search-deleted-receipts');
+            if (!listEl) return;
+
+            const query = searchEl ? searchEl.value.trim().toLowerCase() : '';
+            const allDeleted = getDeletedReceiptsArray()
+                .map((item, idx) => ({ item: item || {}, idx }))
+                .sort((a, b) => {
+                    const da = String(a.item.deletedAt || a.item.deletedDate || a.item.date || '');
+                    const db = String(b.item.deletedAt || b.item.deletedDate || b.item.date || '');
+                    return db.localeCompare(da);
+                });
+
+            const filtered = allDeleted.filter(({ item }) => {
+                if (!query) return true;
+                const haystack = [
+                    item.person,
+                    item.no,
+                    item.work,
+                    item.date,
+                    item.deletedDate,
+                    item.deleteNote || item.note
+                ].map(v => String(v || '').toLowerCase()).join(' ');
+                return haystack.includes(query);
+            });
+
+            if (countLabel) {
+                countLabel.innerText = `${filtered.length} وەسڵ`;
+            }
+
+            listEl.innerHTML = '';
+            if (filtered.length === 0) {
+                listEl.innerHTML = allDeleted.length === 0
+                    ? '<p class="text-xs text-slate-400 py-6 text-center">هیچ وەسڵێکی سڕاوە لە database.json دا تۆمار نەکراوە</p>'
+                    : '<p class="text-xs text-slate-400 py-6 text-center">هیچ ئەنجامێک نەدۆزرایەوە</p>';
+                return;
+            }
+
+            filtered.forEach(({ item, idx }) => {
+                const isSelected = activeDeletedIndex === idx;
+                const card = document.createElement('div');
+                card.className = `p-2.5 rounded-xl border cursor-pointer transition text-xs ${
+                    isSelected
+                        ? 'bg-red-950/60 border-red-500'
+                        : 'bg-slate-900 hover:bg-red-950/30 border-slate-700'
+                }`;
+                const personTxt = escapeHtml(item.person || 'نەزانراو');
+                const noTxt = escapeHtml(item.no || '-');
+                const dateTxt = escapeHtml(item.date || '-');
+                const delDateTxt = escapeHtml(item.deletedDate || (item.deletedAt ? String(item.deletedAt).slice(0, 10) : '-'));
+                const workTxt = escapeHtml(item.work || 'گشتی');
+                const noteTxt = escapeHtml(item.deleteNote || item.note || 'دیاری نەکراوە');
+
+                card.innerHTML = `
+                    <div class="flex justify-between items-center mb-1">
+                        <span class="font-bold text-red-300 font-mono">No. ${noTxt}</span>
+                        <span class="text-[10px] text-slate-400 font-mono">سڕاوەتەوە: ${delDateTxt}</span>
+                    </div>
+                    <div class="font-bold text-white mb-0.5">${personTxt}</div>
+                    <div class="text-[11px] text-slate-400 mb-1">${workTxt} · بەرواری وەسڵ: ${dateTxt}</div>
+                    <div class="text-[11px] text-red-200 bg-red-950/50 border border-red-900/50 rounded px-2 py-1 break-words">
+                        <strong>هۆکار:</strong> ${noteTxt}
+                    </div>
+                `;
+                card.onclick = () => renderDeletedReceipt(item, idx);
+                listEl.appendChild(card);
+            });
+        }
+
+        function renderDeletedReceipt(item, idx) {
+            if (!item) return;
+            activeDeletedIndex = idx;
+            renderDeletedReceiptsList();
+
+            document.getElementById('receipt-empty-state').classList.add('hidden');
+            document.getElementById('receipt-active-view').classList.remove('hidden');
+
+            const delBanner = document.getElementById('render-deleted-banner');
+            if (delBanner) {
+                delBanner.classList.remove('hidden');
+                const delDateTxt = item.deletedDate || (item.deletedAt ? String(item.deletedAt).slice(0, 10) : '-');
+                document.getElementById('render-deleted-date').innerText = `بەرواری سڕینەوە: ${delDateTxt}`;
+                document.getElementById('render-deleted-meta').innerText = `وەستا: ${item.person || '-'} | کار: ${item.work || '-'}`;
+                document.getElementById('render-deleted-note').innerText = item.deleteNote || item.note || 'دیاری نەکراوە';
+            }
+
+            const previewTag = document.getElementById('preview-mode-tag');
+            if (previewTag) {
+                previewTag.innerText = '🗑️ وەسڵی سڕاوە';
+                previewTag.className = 'text-red-400 font-bold';
+            }
+
+            document.getElementById('render-date').innerText = `التاريخ: ${item.date || ''}`;
+            document.getElementById('render-receipt-no').innerText = item.no || '';
+
+            const middleEl = document.getElementById('render-middle-content');
+            middleEl.innerHTML = item.html || '<p class="text-center text-gray-400 py-6">زانیاری نوسراو لەم وەسڵەدا نییە</p>';
+
+            const sigContainer = document.getElementById('render-signatures-container');
+            const sigWrapper = document.getElementById('render-signatures-wrapper');
+            if (item.signaturesHtml && String(item.signaturesHtml).trim()) {
+                sigWrapper.style.display = 'block';
+                sigContainer.innerHTML = item.signaturesHtml;
+            } else {
+                sigWrapper.style.display = 'none';
+                sigContainer.innerHTML = '';
+            }
         }
 
         function prevReceipt() {
@@ -876,11 +1121,12 @@
             const personCount = Object.keys(dbData.persons).length;
 
             Object.entries(dbData.persons || {}).forEach(([pName, pData]) => {
-                const receipts = pData.receipts || [];
+                const receipts = (pData && Array.isArray(pData.receipts)) ? pData.receipts : [];
                 totalReceiptCount += receipts.length;
 
                 receipts.forEach(r => {
-                    const homes = r.homes || [];
+                    if (!r) return;
+                    const homes = Array.isArray(r.homes) ? r.homes : [];
                     const workName = r.work || 'گشتی';
 
                     if (homes.length === 0) {
@@ -891,6 +1137,7 @@
                     } else {
                         homes.forEach(h => {
                             const hStr = String(h).trim();
+                            if (!hStr) return;
                             housesSet.add(hStr);
                             if (!houseHierarchyMap[hStr]) houseHierarchyMap[hStr] = {};
                             if (!houseHierarchyMap[hStr][pName]) houseHierarchyMap[hStr][pName] = {};
@@ -901,9 +1148,14 @@
                 });
             });
 
+            const deletedCount = getDeletedReceiptsArray().length;
             document.getElementById('stat-total-receipts').innerText = totalReceiptCount.toLocaleString();
             document.getElementById('stat-total-persons').innerText = personCount.toLocaleString();
             document.getElementById('stat-total-houses').innerText = housesSet.size.toLocaleString();
+            const statDeleted = document.getElementById('stat-total-deleted');
+            if (statDeleted) statDeleted.innerText = deletedCount.toLocaleString();
+            const tabDeletedCount = document.getElementById('deleted-tab-count');
+            if (tabDeletedCount) tabDeletedCount.innerText = deletedCount.toLocaleString();
         }
 
         function explorerResetToRoot() {
