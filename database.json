@@ -22759,6 +22759,11 @@
       "works": [
         "کاری شتایگەر"
       ]
+    },
+    "شاخەوان نوری اسماعیل": {
+      "receipts": [],
+      "lastReceiptNo": null,
+      "works": []
     }
   },
   "works": [
@@ -22861,6 +22866,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-22T04:52:07.987Z",
+  "lastUpdated": "2026-12-22T05:54:19.310Z",
   "lastUpdatedFormatted": "2026/12/22"
 }
