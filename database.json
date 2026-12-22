@@ -9063,9 +9063,19 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\">ئێمە وەکوو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (بۆیاغی داخلی).</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانووی ژمارە&nbsp;&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(103)</span></bdi>‏، تەسڵیحات،&nbsp;</font></div><div><br></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;&nbsp;‏&nbsp;&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(200,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: مریوان نعمان کەریم&nbsp; 07701255949</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">چێککردنەوە</p>\n        <p class=\"name\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">وەستا مریوان</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "8988",
+          "date": "2026/12/22",
+          "work": "کاری سبوغ",
+          "homes": [
+            "117"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\">ئێمە وەکوو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (بۆیاغ).</font></div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">خانووی ژمارە&nbsp;&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(117)</span></bdi>‏,&nbsp;</font></li><li><font size=\"5\">&nbsp;بۆیاغی داخلی، بری پارەی حەقدەست&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(750,000 دینار)</span></bdi>‏&nbsp;</font></li><li><font size=\"5\">&nbsp;بۆیاغی خارجی، بری پارەی حەقدەست ‏<bdi dir=\"rtl\"><span class=\"money-counting\">(250,000 دینار)</span></bdi>‏&nbsp;</font></li></ul></div><div><br></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;&nbsp;‏&nbsp;&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(1,000,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: مریوان نعمان کەریم&nbsp; 07701255949</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا مریوان</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "8892",
+      "lastReceiptNo": "8988",
       "works": [
         "کاری سبوغ"
       ]
@@ -22897,7 +22907,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 8988,
+  "currentReceiptNo": 8989,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -22968,6 +22978,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-22T08:54:27.881Z",
+  "lastUpdated": "2026-12-22T10:06:37.946Z",
   "lastUpdatedFormatted": "2026/12/22"
 }
