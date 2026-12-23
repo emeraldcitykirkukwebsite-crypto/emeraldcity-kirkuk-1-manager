@@ -20680,9 +20680,17 @@
           "homes": [],
           "html": "<div><font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;پسوڵەی پارە</font><div><br></div><div><br></div><div><ul><li><span style=\"font-size: x-large;\">هێنانی (13) کاروان تێکەڵە، هەر کاروانی بە (80,000 دینار)</span></li><li><span style=\"font-size: x-large;\">تێکەڵە بۆ جادەی دەرەوە هاتووە</span></li></ul><div><font size=\"5\"><br></font></div></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><div><font size=\"5\">کۆی پارەی گشتی ‏ ‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,040,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: شاخەوان ابوبکر</font></div><div><font size=\"5\">ژمارەی تەلەفۆن: 07518594590</font></div></div></div><div><font size=\"5\"><br></font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">چێککردنەوە</p>\n        <p class=\"name\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">کاك شاخەوان</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "8991",
+          "date": "2026/12/23",
+          "work": "کارکردن بۆ پرۆژە",
+          "homes": [],
+          "html": "<div><font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;پسوڵەی پارە</font></div><div><font size=\"5\">رۆژی هێنانی تێکەڵە (2026-12-22) و (2026-12-23)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">گەڵابەی گەورە (20م)<br></font><div><ul><li><span style=\"font-size: x-large;\">هێنانی (46) کاروان تێکەڵە، هەر کاروانی بە (90,000 دینار)</span></li><li><span style=\"font-size: x-large;\">تێکەڵە بۆ پێش جادەی خانووی ژمارە (215) تا (243)</span></li></ul><div><font size=\"5\"><br></font></div></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><div><font size=\"5\">کۆی پارەی گشتی ‏ ‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(4,140,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: شاخەوان ابوبکر</font></div><div><font size=\"5\">ژمارەی تەلەفۆن: 07518594590&nbsp; &nbsp;07701306229</font></div></div></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار کەیوان</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك شاخەوان</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "7476",
+      "lastReceiptNo": "8991",
       "works": [
         "کارکردن بۆ پرۆژە"
       ]
@@ -22925,7 +22933,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 8991,
+  "currentReceiptNo": 8992,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -22996,6 +23004,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-23T05:41:45.790Z",
+  "lastUpdated": "2026-12-23T06:17:42.345Z",
   "lastUpdatedFormatted": "2026/12/23"
 }
