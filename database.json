@@ -15464,16 +15464,6 @@
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا پێشواز</p>\n    </div>\n                \n                \n                \n            "
         },
         {
-          "no": "9006",
-          "date": "2026/12/23",
-          "work": "کاری مەغریبی",
-          "homes": [
-            "164"
-          ],
-          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (تەڵس).</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(164)</span></bdi>‏</font></div><div><br></div><div><font size=\"5\">کۆی گشتی بڕی پارە&nbsp;&nbsp;‏ ‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(500$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: پێشواز تارق جەلیل 07507991539&nbsp; 07713226886</font></div>",
-          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا پێشواز</p>\n    </div>\n                \n                \n                \n            "
-        },
-        {
           "no": "9008",
           "date": "2026/12/23",
           "work": "کاری مەغریبی",
@@ -15482,9 +15472,19 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (تەڵس).</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(94)</span></bdi>‏</font></div><div><br></div><div><font size=\"5\">کۆی گشتی بڕی پارە&nbsp;&nbsp;‏ ‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(500$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: پێشواز تارق جەلیل 07507991539&nbsp; 07713226886</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا پێشواز</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "9009",
+          "date": "2026/12/23",
+          "work": "کاری مەغریبی",
+          "homes": [
+            "100"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (تەڵس).</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(100)</span></bdi>‏</font></div><div><br></div><div><font size=\"5\">کۆی گشتی بڕی پارە&nbsp;&nbsp;‏ ‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(500$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: پێشواز تارق جەلیل 07507991539&nbsp; 07713226886</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا پێشواز</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "9008",
+      "lastReceiptNo": "9009",
       "works": [
         "کاری بۆیاغ",
         "کاری مەغریبی"
@@ -23058,7 +23058,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9009,
+  "currentReceiptNo": 9010,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -23181,10 +23181,24 @@
       "deleteNote": "دراندم، خانووی ژمارە 94 بوو",
       "deletedAt": "2026-12-23T12:00:11.480Z",
       "deletedDate": "2026/12/23"
+    },
+    {
+      "person": "پێشواز تارق جەلیل",
+      "no": "9006",
+      "date": "2026/12/23",
+      "work": "کاری مەغریبی",
+      "homes": [
+        "164"
+      ],
+      "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (تەڵس).</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(164)</span></bdi>‏</font></div><div><br></div><div><font size=\"5\">کۆی گشتی بڕی پارە&nbsp;&nbsp;‏ ‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(500$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: پێشواز تارق جەلیل 07507991539&nbsp; 07713226886</font></div>",
+      "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا پێشواز</p>\n    </div>\n                \n                \n                \n            ",
+      "deleteNote": "دراندم، خانووی ژمارە 94 بوو",
+      "deletedAt": "2026-12-23T12:00:20.101Z",
+      "deletedDate": "2026/12/23"
     }
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-23T12:00:14.768Z",
+  "lastUpdated": "2026-12-23T12:05:00.526Z",
   "lastUpdatedFormatted": "2026/12/23"
 }
