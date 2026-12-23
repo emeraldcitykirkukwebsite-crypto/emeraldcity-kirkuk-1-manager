@@ -2380,9 +2380,19 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکوو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (جبسی بۆرد).</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانوی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(156)</span></bdi>‏</font></div><div><br></div><div><br></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,800$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: علی حسن فارس&nbsp; &nbsp;07502012067&nbsp; 07804663366</font></div><div><font size=\"5\"><br></font></div><div><br></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کارەکە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك همداد</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا علی</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "8990",
+          "date": "2026/12/23",
+          "work": "کاری مەغریبی",
+          "homes": [
+            "166"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکوو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (جبسی بۆرد).</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانوی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(166)</span></bdi>‏</font></div><div><br></div><div><br></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,800$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: علی حسن فارس&nbsp; &nbsp;07502012067&nbsp; 07804663366</font></div><div><font size=\"5\"><br></font></div><div><br></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کارەکە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك همداد</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا علی</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "8962",
+      "lastReceiptNo": "8990",
       "works": [
         "عقد تەسلیم کردن",
         "کاری مەغریبی"
@@ -22915,7 +22925,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 8990,
+  "currentReceiptNo": 8991,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -22986,6 +22996,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-23T05:40:44.009Z",
+  "lastUpdated": "2026-12-23T05:41:45.790Z",
   "lastUpdatedFormatted": "2026/12/23"
 }
