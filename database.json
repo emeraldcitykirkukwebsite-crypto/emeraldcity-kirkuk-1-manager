@@ -18013,9 +18013,17 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (کاشی حمام و تەوالێت)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(152)</span></bdi>‏، (250.41م)، مەتری بە (7,000 دینار)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە ‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,752,870 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: سهراب سادقی&nbsp; 989146247991</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئاگاداری: زەرعە کراوە لەلایەن ئەندازیار کەیوان.</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">چێککردنەوە</p>\n        <p class=\"name\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ئاگاداری کار</p>\n        <p class=\"name\">کاك حیکمەت</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">کاك سهراب</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "9017",
+          "date": "2026/12/24",
+          "work": "پارەی سولفە",
+          "homes": [],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; پسووڵەی پارە</font><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><br></div><div><div><font size=\"5\">هۆکاری پارە وەرگرتن: بۆ مەسرەف</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">بری پارەی وەرگیراو پێشر:&nbsp;&nbsp;‏ ‏ ‏ ‏ ‏<bdi dir=\"rtl\"><span class=\"money-counting\">(0 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">بڕی پاری داواکراو بۆ وەستا: ‏ ‏ ‏ ‏ ‏<bdi dir=\"rtl\"><span class=\"money-counting\">(300,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">کۆی گشتی بری پارەی وەرگیراو:&nbsp;&nbsp;‏ ‏ ‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(300,000 دینار)</span></bdi>‏&nbsp;</font></div></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">ناو: سهراب سادقی&nbsp; 989146247991</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك سهراب</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "8068",
+      "lastReceiptNo": "9017",
       "works": [
         "کاری کاشی"
       ]
@@ -23123,7 +23131,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9017,
+  "currentReceiptNo": 9018,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -23278,6 +23286,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-24T06:07:19.542Z",
+  "lastUpdated": "2026-12-24T06:10:50.157Z",
   "lastUpdatedFormatted": "2026/12/24"
 }
