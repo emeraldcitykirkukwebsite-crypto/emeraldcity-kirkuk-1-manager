@@ -22818,9 +22818,17 @@
           ],
           "html": "<div><font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری&nbsp;</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (کاشی دیوار)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانووی ژمارە <bdi dir=\"ltr\"><span class=\"home\">(202)</span></bdi>‏، (243.5م)، مەتری بە (7،000 دینار)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە:&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,704,500 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: فیروز فرزندە عبداللە&nbsp; 09148535315</font></div><div><font size=\"5\">زەرعە لەلایەن ئەندازیار کەیوان کراوە</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك فیروز</p>\n    </div>\n                            \n                            \n                            \n                        "
+        },
+        {
+          "no": "9022",
+          "date": "2026/12/24",
+          "work": "کاری کاشی",
+          "homes": [],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; پسووڵەی پارە</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئیستلام خانووەکان</font></div><div><div><font size=\"5\">خانووی ژمارە (202)، بری پارە ‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,704,500 دینار)</span></bdi>‏&nbsp;</font></div></div><div><div><font size=\"5\">خانووی ژمارە (203)، بری پارە ‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,711,500 دینار)</span></bdi>‏&nbsp;</font></div></div><div><div><font size=\"5\">خانووی ژمارە (195)، بری پارە ‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,554,000 دینار)</span></bdi>‏&nbsp;</font></div></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(4,970,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">بری پارەی وەرگیراو سولفە&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بری پارەی ئیستلام</font></div><div><font size=\"5\">&nbsp; &nbsp; &nbsp; (2،700،000 دینار)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-&nbsp; &nbsp; &nbsp; <font color=\"#ff0000\">(4،970،000 دینار)</font></font></div><div><font size=\"5\"><font color=\"#ff0000\"><br></font></font></div><div><div><br></div><div><font size=\"5\">بری پارەی ماوە وەستا وەریبگرێت:&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(2,270,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: فیروز فرزندە عبداللە&nbsp; 09148535315</font></div></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك فیروز</p>\n    </div>\n                            \n                            \n                            \n                        "
         }
       ],
-      "lastReceiptNo": "9021",
+      "lastReceiptNo": "9022",
       "works": [
         "کاری کاشی"
       ]
@@ -23171,7 +23179,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9022,
+  "currentReceiptNo": 9023,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -23326,6 +23334,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-24T08:38:39.046Z",
+  "lastUpdated": "2026-12-24T08:52:27.563Z",
   "lastUpdatedFormatted": "2026/12/24"
 }
