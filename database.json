@@ -16621,18 +16621,6 @@
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا سیف</p>\n    </div>\n                \n                \n                \n            "
         },
         {
-          "no": "9038",
-          "date": "2026/12/26",
-          "work": "کاری بۆیاغ",
-          "homes": [
-            "30",
-            "61",
-            "25"
-          ],
-          "html": "<div><font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (بۆیاغ).</font></div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(30)</span></bdi>‏, (تەسڵیحات)، بری پارە</font> ‏<span style=\"font-size: x-large;\"> ‏</span><bdi dir=\"rtl\" style=\"font-size: x-large;\"><span class=\"money-counting\">(50,000 دینار)</span></bdi><span style=\"font-size: x-large;\">‏&nbsp;</span></li><li><font size=\"5\">خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(61)</span></bdi>‏, (تەسڵیحات و بۆیاغ)، بری پارە</font> ‏<span style=\"font-size: x-large;\"> ‏</span><bdi dir=\"rtl\" style=\"font-size: x-large;\"><span class=\"money-counting\">(300,000 دینار)</span></bdi><span style=\"font-size: x-large;\">‏&nbsp;</span></li><li><font size=\"5\">خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(25)</span></bdi>‏, (تەسڵیحات)، بری پارە</font> ‏<span style=\"font-size: x-large;\"> ‏</span><bdi dir=\"rtl\" style=\"font-size: x-large;\"><span class=\"money-counting\">(50,000 دینار)</span></bdi><span style=\"font-size: x-large;\">‏&nbsp;</span></li><li></li></ul></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە:&nbsp;&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(400,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: سیف نهاد احمد 07700249611</font></div></div>",
-          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا سیف</p>\n    </div>\n                \n                \n                \n            "
-        },
-        {
           "no": "9039",
           "date": "2026/12/26",
           "work": "کاری بۆیاغ",
@@ -23259,6 +23247,22 @@
       "works": [
         "کاری کاشی"
       ]
+    },
+    "محمد احمد محمود": {
+      "receipts": [
+        {
+          "no": "9040",
+          "date": "2026/12/26",
+          "work": "کاری گەچکاری",
+          "homes": [],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;پسووڵەی پارە بە سولفە</font><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">بری پارەی وەرگیراو پێشتر:&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(0 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">بری پارەی داواکراو:&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(300,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">کۆی گشتی بری پارە:&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(300,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">ناو: محمد احمد محمود&nbsp; 0098914481272795&nbsp; &nbsp;07740990845</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناو</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك محمد</p>\n    </div>\n                \n                \n                \n            "
+        }
+      ],
+      "lastReceiptNo": "9040",
+      "works": [
+        "کاری گەچکاری"
+      ]
     }
   },
   "works": [
@@ -23291,7 +23295,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9040,
+  "currentReceiptNo": 9041,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -23540,10 +23544,26 @@
       "deleteNote": "دراندم، ناو کاك فریادم گۆری بۆ کاك هانا",
       "deletedAt": "2026-12-26T08:16:39.009Z",
       "deletedDate": "2026/12/26"
+    },
+    {
+      "person": "سیف نهاد احمد",
+      "no": "9038",
+      "date": "2026/12/26",
+      "work": "کاری بۆیاغ",
+      "homes": [
+        "30",
+        "61",
+        "25"
+      ],
+      "html": "<div><font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (بۆیاغ).</font></div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(30)</span></bdi>‏, (تەسڵیحات)، بری پارە</font> ‏<span style=\"font-size: x-large;\"> ‏</span><bdi dir=\"rtl\" style=\"font-size: x-large;\"><span class=\"money-counting\">(50,000 دینار)</span></bdi><span style=\"font-size: x-large;\">‏&nbsp;</span></li><li><font size=\"5\">خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(61)</span></bdi>‏, (تەسڵیحات و بۆیاغ)، بری پارە</font> ‏<span style=\"font-size: x-large;\"> ‏</span><bdi dir=\"rtl\" style=\"font-size: x-large;\"><span class=\"money-counting\">(300,000 دینار)</span></bdi><span style=\"font-size: x-large;\">‏&nbsp;</span></li><li><font size=\"5\">خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(25)</span></bdi>‏, (تەسڵیحات)، بری پارە</font> ‏<span style=\"font-size: x-large;\"> ‏</span><bdi dir=\"rtl\" style=\"font-size: x-large;\"><span class=\"money-counting\">(50,000 دینار)</span></bdi><span style=\"font-size: x-large;\">‏&nbsp;</span></li><li></li></ul></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە:&nbsp;&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(400,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: سیف نهاد احمد 07700249611</font></div></div>",
+      "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا سیف</p>\n    </div>\n                \n                \n                \n            ",
+      "deleteNote": "دراندم، بۆیاغ پەناڵ بۆ خانوی ژمارە 30",
+      "deletedAt": "2026-12-26T10:09:52.190Z",
+      "deletedDate": "2026/12/26"
     }
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-26T10:09:23.913Z",
+  "lastUpdated": "2026-12-26T11:32:55.890Z",
   "lastUpdatedFormatted": "2026/12/26"
 }
