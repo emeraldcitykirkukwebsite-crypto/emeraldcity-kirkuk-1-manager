@@ -23157,6 +23157,11 @@
       "works": [
         "کاری شاب"
       ]
+    },
+    "سلێمان احمد محمود": {
+      "receipts": [],
+      "lastReceiptNo": null,
+      "works": []
     }
   },
   "works": [
@@ -23344,6 +23349,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-26T05:57:37.554Z",
+  "lastUpdated": "2026-12-26T06:01:46.173Z",
   "lastUpdatedFormatted": "2026/12/26"
 }
