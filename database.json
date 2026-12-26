@@ -23054,9 +23054,17 @@
           "homes": [],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; پسووڵەی پارە سولفە</font><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">بری پارەی وەرگیراو پێشتر:&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,000,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">بری پارەی داواکراو:&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(500,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">کۆی گشتی بری پارە:&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(1,500,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">ناو: هێڤی عبداللە احمد&nbsp; &nbsp;07515337181&nbsp; &nbsp;07875709498</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك هێڤی</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "9030",
+          "date": "2026/12/26",
+          "work": "کاری کاشی",
+          "homes": [],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; پسووڵەی پارە سولفە</font><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">بری پارەی وەرگیراو پێشتر:&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,000,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">بری پارەی داواکراو:&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(500,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">کۆی گشتی بری پارە:&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(1,500,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">ناو: هێڤی عبداللە احمد&nbsp; &nbsp;07515337181&nbsp; &nbsp;07875709498</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\" color=\"#ff0000\">ئاگاداری 8994 \"\"ئەم وەسڵە دووبارە ڕاکێشراوە، وەستا هێڤی وەسڵەکەی لەماڵ لەبیر کردووە\"\"</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك هێڤی</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "8994",
+      "lastReceiptNo": "9030",
       "works": [
         "کاری کاشی"
       ]
@@ -23241,7 +23249,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9030,
+  "currentReceiptNo": 9031,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -23410,6 +23418,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-26T06:42:02.409Z",
+  "lastUpdated": "2026-12-26T07:14:31.350Z",
   "lastUpdatedFormatted": "2026/12/26"
 }
