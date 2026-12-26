@@ -22948,16 +22948,6 @@
           "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">ئاگادار کار</p>\n        <p class=\"name\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">کاك هاوکار</p>\n    </div>\n                \n                \n                \n            "
         },
         {
-          "no": "8976",
-          "date": "2026/12/21",
-          "work": "کاری فلین",
-          "homes": [
-            "148"
-          ],
-          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (فلین)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانووی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(148)</span></bdi>‏، کارکردن بە گۆترە</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە:&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(3,600$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">هاوکار تاهیر مستەفا&nbsp; 07504786465&nbsp;</font></div>",
-          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك هاوکار</p>\n    </div>\n                \n                \n                \n            "
-        },
-        {
           "no": "8996",
           "date": "2026/12/23",
           "work": "کاری فلین",
@@ -23498,10 +23488,24 @@
       "deleteNote": "دراندم، پارەکەی گۆرا بۆ 2000$ک",
       "deletedAt": "2026-12-26T07:54:56.454Z",
       "deletedDate": "2026/12/26"
+    },
+    {
+      "person": "هاوکار تاهیر مستەفا",
+      "no": "8976",
+      "date": "2026/12/21",
+      "work": "کاری فلین",
+      "homes": [
+        "148"
+      ],
+      "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (فلین)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانووی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(148)</span></bdi>‏، کارکردن بە گۆترە</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە:&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(3,600$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">هاوکار تاهیر مستەفا&nbsp; 07504786465&nbsp;</font></div>",
+      "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك هاوکار</p>\n    </div>\n                \n                \n                \n            ",
+      "deleteNote": "دراندم، پارەکەی گۆرا بۆ 3000$ک",
+      "deletedAt": "2026-12-26T07:56:15.263Z",
+      "deletedDate": "2026/12/26"
     }
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-26T07:55:36.164Z",
+  "lastUpdated": "2026-12-26T07:56:18.550Z",
   "lastUpdatedFormatted": "2026/12/26"
 }
