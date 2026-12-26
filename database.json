@@ -11805,9 +11805,19 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (شەربەت).</font></div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">بۆ خانووی ژمارە &nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(239)</span></bdi>‏</font></li></ul></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە ‏ ‏ ‏ ‏ ‏&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(0 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: صلاح شاکر الخلیوی&nbsp; 07755140461</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناو</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك صلاح</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "9026",
+          "date": "2026/12/26",
+          "work": "کارکردن بۆ پرۆژە",
+          "homes": [
+            "239"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (شەربەت).</font></div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">بۆ خانووی ژمارە &nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(239)</span></bdi>‏</font></li></ul></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە ‏ ‏ ‏ ‏ ‏&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(200,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: صلاح شاکر الخلیوی&nbsp; 07755140461</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناو</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك صلاح</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "9025",
+      "lastReceiptNo": "9026",
       "works": [
         "کارکردن بۆ پرۆژە"
       ]
@@ -23215,7 +23225,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9026,
+  "currentReceiptNo": 9027,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -23370,6 +23380,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-26T06:15:53.493Z",
+  "lastUpdated": "2026-12-26T06:16:49.746Z",
   "lastUpdatedFormatted": "2026/12/26"
 }
