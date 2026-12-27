@@ -23286,9 +23286,20 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (بۆیاغی خارجی)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانووی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(142 - 136)</span></bdi>‏، کارکردن بە گۆترە، بری پارە بۆ هەر خانوویەك (400،000 دینار)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(800,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: بەشدار برهان عباس&nbsp; 07708136699</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناو</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك بەشدار</p>\n    </div>\n                            \n                            \n                            \n                        "
+        },
+        {
+          "no": "9044",
+          "date": "2026/12/27",
+          "work": "کاری کاشی",
+          "homes": [
+            "135",
+            "145"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (بۆیاغی داخلی)</font></div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">خانووی ژمارە ‏ ‏<bdi dir=\"ltr\"><span class=\"home\">(135)</span></bdi>‏، تەنها دیوار، (235م)، مەتری بە (1،250 دینار)، بری پارە ‏<bdi dir=\"rtl\"><span class=\"money-counting\">(293,750 دینار)</span></bdi>‏&nbsp;</font></li><li><font size=\"5\">خانووی ژمارە ‏ ‏<bdi dir=\"ltr\"><span class=\"home\">(145)</span></bdi>‏،دیوار (470م) و سەقف (218م)،&nbsp;کۆی گشتی مەتر (688م) </font><span style=\"font-size: x-large;\">مەتری بە (1،250 دینار)، بری پارە ‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(860,000 دینار)</span></bdi>‏&nbsp;</span></li></ul><ul><li><br></li></ul></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە ‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(1,153,750 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: بەشدار برهان عباس&nbsp; 07708136699</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئاگاداری \"\"خانوی ژمارە (135) وەستا بەشدار تا نیوەی کاری سبووغی تێدا کرد، کەوا کۆی گشتی زەرعەی دیوار (470م) بوو. بۆیە تەنها نیوەی زەرعە بۆی حساب کرا کە (235م)ە.\"\"</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناو</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك بەشدار</p>\n    </div>\n                            \n                            \n                            \n                        "
         }
       ],
-      "lastReceiptNo": "9043",
+      "lastReceiptNo": "9044",
       "works": [
         "کاری بۆیاغ"
       ]
@@ -23324,7 +23335,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9044,
+  "currentReceiptNo": 9045,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -23607,6 +23618,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-27T07:09:28.797Z",
+  "lastUpdated": "2026-12-27T07:20:57.676Z",
   "lastUpdatedFormatted": "2026/12/27"
 }
