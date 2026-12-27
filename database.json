@@ -23275,9 +23275,23 @@
       ]
     },
     "بەشدار برهان عباس": {
-      "receipts": [],
-      "lastReceiptNo": null,
-      "works": []
+      "receipts": [
+        {
+          "no": "9043",
+          "date": "2026/12/27",
+          "work": "کاری کاشی",
+          "homes": [
+            "142",
+            "136"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (بۆیاغی خارجی)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانووی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(142 - 136)</span></bdi>‏، کارکردن بە گۆترە، بری پارە بۆ هەر خانوویەك (400،000 دینار)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(800,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: بەشدار برهان عباس&nbsp; 07708136699</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناو</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك بەشدار</p>\n    </div>\n                            \n                            \n                            \n                        "
+        }
+      ],
+      "lastReceiptNo": "9043",
+      "works": [
+        "کاری بۆیاغ"
+      ]
     }
   },
   "works": [
@@ -23310,7 +23324,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9043,
+  "currentReceiptNo": 9044,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -23593,6 +23607,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-27T07:02:08.427Z",
+  "lastUpdated": "2026-12-27T07:09:28.797Z",
   "lastUpdatedFormatted": "2026/12/27"
 }
