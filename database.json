@@ -15044,9 +15044,17 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;رقم البیت ‏<bdi dir=\"ltr\"><span class=\"home\">(172)</span></bdi>‏&nbsp;</font><div><font size=\"5\"><br></font><div><ul><li><font size=\"5\">ترك مطبخ حار</font></li><li><font size=\"5\">تحویل مکان سنك الی منوار</font></li><li><font size=\"5\">ترك بوری غسالە مقابل درج</font></li><li><font size=\"5\">ترك تصریف مجاری انلیت 80سم * 80سم بالزاویە</font></li><li><font size=\"5\">ترك تصریف انلیت للغرفە هول</font></li></ul><div><font size=\"5\"><br></font></div></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">اسم صاحب البیت: محمد شکور محمود جاسم 07708726664</font></div></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">صاحب البیت</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">محمد شکور</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "9053",
+          "date": "2026/12/28",
+          "work": "وەسلەکان",
+          "homes": [],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری (کۆمپانیای جیهان)</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (قیڕ)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">بەشی ستابلایزەر موکەسەر بە پانی (10سم) دوای کوتانەوە بە حادیلە</font></div><div><font size=\"5\">(3581م<sup>٢</sup>)، بری پارە بۆ هەر مەترێك دووجار (13،500 دینار)<br></font><div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(48,343,500 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناوی بەڵێندەر: ئیبراهیم عوبێد محمد&nbsp; 07706693388</font></div></div></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار کەیوان</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی بەڵێندەر</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار ابراهیم</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "8964",
+      "lastReceiptNo": "9053",
       "works": [
         "وەسلەکان"
       ]
@@ -23403,7 +23411,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9053,
+  "currentReceiptNo": 9054,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -23701,6 +23709,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-28T05:22:57.134Z",
+  "lastUpdated": "2026-12-28T06:49:48.112Z",
   "lastUpdatedFormatted": "2026/12/28"
 }
