@@ -21351,9 +21351,23 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;پسوڵەی پارە</font><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">شکاندنی ستارە لە خانوی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(188)</span></bdi>‏، بری پارە&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(100,000 دینار)</span></bdi>‏&nbsp;</font></li><li><font size=\"5\"><br></font></li><li><font size=\"5\">شکاندنی دیوار لە خانوی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(174 - 150 - 154 - 182 - 170 - 168 - 158 - 156)</span></bdi>‏، بری پارە بۆ هەر خانویەك (100،000 دینار)، کۆی گشتی خانوو (8) خانو ،کۆی گشتی بری پارە&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(800,000 دینار)</span></bdi>‏&nbsp;</font></li></ul><div><font size=\"5\"><br></font></div></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(900,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: ئارام یاسین احمد&nbsp; 07505072385</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">ئاگاداری کار</p>\n        <p class=\"name\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">کاك ئارام</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "9067",
+          "date": "2026/12/29",
+          "work": "کارکردن بۆ پرۆژە",
+          "homes": [
+            "199",
+            "209",
+            "201",
+            "131",
+            "36"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;پسوڵەی پارە</font><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">پاکردنەوەی خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(199)</span></bdi>‏، بری پارە ‏ ‏ ‏<bdi dir=\"rtl\"><span class=\"money-counting\">(120,000 دینار)</span></bdi>‏&nbsp;</font></li><li><font size=\"5\">پاکردنەوەی خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(209)</span></bdi>‏، بری پارە ‏ ‏ ‏<bdi dir=\"rtl\"><span class=\"money-counting\">(120,000 دینار)</span></bdi>‏&nbsp;</font></li><li><font size=\"5\">پاکردنەوەی خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(201)</span></bdi>‏، بری پارە ‏ ‏ ‏<bdi dir=\"rtl\"><span class=\"money-counting\">(120,000 دینار)</span></bdi>‏&nbsp;</font></li><li><font size=\"5\">هەڵقەندنی کاشی خانوی ژمارە&nbsp;‏&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(131)</span></bdi>‏&nbsp;، بری پارە&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(120,000 دینار)</span></bdi>‏&nbsp;</font></li><li><font size=\"5\">خانووی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(36)</span></bdi>‏، گەورە کردنەوەی جێگای دەرگا، (2) دەرگا، هەدیە کرا بۆ کاك سەرباز</font></li></ul><div><font size=\"5\"><br></font></div></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(480,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: ئارام یاسین احمد&nbsp; 07774343787</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك ئارام</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "7515",
+      "lastReceiptNo": "9067",
       "works": [
         "کارکردن بۆ پرۆژە"
       ]
@@ -23536,7 +23550,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9067,
+  "currentReceiptNo": 9068,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -23860,6 +23874,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-29T07:57:13.727Z",
+  "lastUpdated": "2026-12-29T08:26:15.066Z",
   "lastUpdatedFormatted": "2026/12/29"
 }
