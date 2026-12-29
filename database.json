@@ -23270,16 +23270,6 @@
           "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">ئاگاداری کار</p>\n        <p class=\"name\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">کاك کمال</p>\n    </div>\n                \n                \n                \n            "
         },
         {
-          "no": "9064",
-          "date": "2026/12/29",
-          "work": "کاری کاشی",
-          "homes": [
-            "190"
-          ],
-          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (کاشی دیوار)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانووی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(190)</span></bdi>‏، (246.39م<sup>٢</sup>)، مەتری بە (7،000 دینار)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,724,730 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: کمال محمد امین&nbsp; 07728949425</font></div></div><div><font size=\"5\">زەرعە لەلایەن ئەندازیار کەیوان کراوە</font></div>",
-          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك کمال</p>\n    </div>\n                \n                \n                \n            "
-        },
-        {
           "no": "9065",
           "date": "2026/12/29",
           "work": "کاری کاشی",
@@ -23837,10 +23827,24 @@
       "deleteNote": "دراندم، چونکە وەسڵێکی ترم بۆی کرد خۆم دامە کاك فریاد، هەمان وەسڵ",
       "deletedAt": "2026-12-28T11:24:28.323Z",
       "deletedDate": "2026/12/28"
+    },
+    {
+      "person": "کمال محمد امین",
+      "no": "9064",
+      "date": "2026/12/29",
+      "work": "کاری کاشی",
+      "homes": [
+        "190"
+      ],
+      "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (کاشی دیوار)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانووی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(190)</span></bdi>‏، (246.39م<sup>٢</sup>)، مەتری بە (7،000 دینار)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,724,730 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: کمال محمد امین&nbsp; 07728949425</font></div></div><div><font size=\"5\">زەرعە لەلایەن ئەندازیار کەیوان کراوە</font></div>",
+      "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك کمال</p>\n    </div>\n                \n                \n                \n            ",
+      "deleteNote": "دراندم، پارەی سولفەم تیا کەم نەکرد",
+      "deletedAt": "2026-12-29T06:51:38.390Z",
+      "deletedDate": "2026/12/29"
     }
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-29T06:51:06.515Z",
+  "lastUpdated": "2026-12-29T07:46:32.545Z",
   "lastUpdatedFormatted": "2026/12/29"
 }
