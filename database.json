@@ -23520,9 +23520,22 @@
       ]
     },
     "یوسف غفور حسن": {
-      "receipts": [],
-      "lastReceiptNo": null,
-      "works": []
+      "receipts": [
+        {
+          "no": "9068",
+          "date": "2026/12/29",
+          "work": "کاری ئەلەمنیۆم",
+          "homes": [
+            "35"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (ئەلەمنیۆم)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانووی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(35)</span></bdi>‏، کارکردن بە گۆترە</font></div><div><br></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(4,100$)</span></bdi>‏</font><span style=\"font-size: x-large;\">&nbsp;</span></div><div><font size=\"5\">ناو: یوسف غفور حسن&nbsp;</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار وریا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناو</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك یوسف</p>\n    </div>\n                \n                \n                \n            "
+        }
+      ],
+      "lastReceiptNo": "9068",
+      "works": [
+        "کاری ئەلەمنیۆم"
+      ]
     }
   },
   "works": [
@@ -23555,7 +23568,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9068,
+  "currentReceiptNo": 9069,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -23879,6 +23892,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-29T08:26:58.884Z",
+  "lastUpdated": "2026-12-29T08:33:02.028Z",
   "lastUpdatedFormatted": "2026/12/29"
 }
