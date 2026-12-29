@@ -7203,9 +7203,19 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکوو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (موخەمەر)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانووی ژمارە&nbsp;&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(163)</span></bdi>‏, (485م)، مەتری بە (2،000 دینار)، بری پارە&nbsp;</font><span style=\"font-size: x-large;\">&nbsp;‏</span><bdi dir=\"rtl\" style=\"font-size: x-large;\"><span class=\"money-counting\">(970,000 دینار)</span></bdi><span style=\"font-size: x-large;\">‏&nbsp;</span></div><div><font size=\"5\">کاری زیادەی کەفماڵ، (20م)، مەتری بە (3،500 دینار)، بری پارە&nbsp;&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(70,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\"><br></font></div><div><br></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;&nbsp;‏&nbsp;&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(1,040,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: وەستا عەلی رەزا&nbsp; (07503405391) + 09012501307</font></div><div><font size=\"5\">زەرعە لەلایەن ئەندازیار کەیوان کراوە</font></div><div><br></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">چێککردنەوە</p>\n        <p class=\"name\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ئاگاداری کار</p>\n        <p class=\"name\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">عەلی</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "9061",
+          "date": "2026/12/29",
+          "work": "کاری گەچکاری",
+          "homes": [
+            "157"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکوو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (موخەمەر)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانووی ژمارە&nbsp;&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(157)</span></bdi>‏, (519م)، مەتری بە (2،000 دینار)</font></div><div><br></div><div><font size=\"5\"><br></font></div><div><br></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;&nbsp;&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,038,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: وەستا عەلی رەزا&nbsp; (07503405391) + 09012501307</font></div><div><font size=\"5\">زەرعە لەلایەن ئەندازیار کەیوان کراوە</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">عەلی</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "8926",
+      "lastReceiptNo": "9061",
       "works": [
         "کاری گەچکاری"
       ]
@@ -23481,7 +23491,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9061,
+  "currentReceiptNo": 9062,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -23791,6 +23801,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-29T05:58:46.682Z",
+  "lastUpdated": "2026-12-29T06:27:34.433Z",
   "lastUpdatedFormatted": "2026/12/29"
 }
