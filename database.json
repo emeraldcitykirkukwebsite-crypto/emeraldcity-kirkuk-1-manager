@@ -22827,9 +22827,19 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (کاشی ئەرزی حەوشە)</font></div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">خانووی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(182)</span></bdi>‏، (37م)، مەتری بە (7،000 دینار).</font></li></ul></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(259,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ئەندازیار شیڤان عبداللە عمر&nbsp; 07714609495</font></div><div><font size=\"5\">زەرعە لەلایەن ئەندازیار کەیوان کراوە</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">مقاول</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار شیڤان</p>\n    </div>\n                            \n                            \n                            \n                        "
+        },
+        {
+          "no": "9078",
+          "date": "2026/12/30",
+          "work": "کاری کاشی",
+          "homes": [
+            "130"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (کاشی ئەرزی حەوشە)</font></div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">خانووی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(130)</span></bdi>‏، (40م)، مەتری بە (7،000 دینار).</font></li></ul></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(280,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ئەندازیار شیڤان عبداللە عمر&nbsp; 07714609495</font></div><div><font size=\"5\">زەرعە لەلایەن ئەندازیار کەیوان کراوە</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">مقاول</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار شیڤان</p>\n    </div>\n                            \n                            \n                            \n                        "
         }
       ],
-      "lastReceiptNo": "9077",
+      "lastReceiptNo": "9078",
       "works": [
         "کاری شتایگەر",
         "کاری سەب",
@@ -23646,7 +23656,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9078,
+  "currentReceiptNo": 9079,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -23970,6 +23980,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-30T06:47:03.244Z",
+  "lastUpdated": "2026-12-30T06:48:17.914Z",
   "lastUpdatedFormatted": "2026/12/30"
 }
