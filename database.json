@@ -12240,9 +12240,19 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (تەئسیس ئاو و ئاوەڕۆ).</font></div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">خانوی ژمارە&nbsp;&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(227)</span></bdi>‏</font></li></ul></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە:&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(1,100,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: سۆران حەوێز احمد&nbsp; &nbsp;07748052848</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازایار هیمداد</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا سۆران</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "9080",
+          "date": "2026/12/30",
+          "work": "کاری بۆری",
+          "homes": [
+            "234"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (تەئسیس ئاو و ئاوەڕۆ).</font></div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">خانوی ژمارە&nbsp;&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(234)</span></bdi>‏</font></li></ul></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە:&nbsp;‏&nbsp;‏&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"total-money-counted\">(1,100,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: سۆران حەوێز احمد&nbsp; &nbsp;07748052848</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازایار هیمداد</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا سۆران</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "9018",
+      "lastReceiptNo": "9080",
       "works": [
         "کاری بۆری",
         "فینیشینگ"
@@ -23666,7 +23676,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9080,
+  "currentReceiptNo": 9081,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -23990,6 +24000,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-30T11:00:23.093Z",
+  "lastUpdated": "2026-12-30T11:22:42.321Z",
   "lastUpdatedFormatted": "2026/12/30"
 }
