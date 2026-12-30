@@ -22121,16 +22121,6 @@
           "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">ئاگاداری کار</p>\n        <p class=\"name\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">وەستا زریان</p>\n    </div>\n                \n                \n                \n            "
         },
         {
-          "no": "8652",
-          "date": "2026/11/24",
-          "work": "کاری ئەلەمنیۆم",
-          "homes": [
-            "173"
-          ],
-          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری&nbsp;</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئ</font><span style=\"font-size: x-large;\">ێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (دەرگا و پەنجەرە)</span><div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">خانووی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(173)</span></bdi>‏، کارکردن بە گۆترە</font></li></ul></div></div></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(2,500$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: زریان عادل غالب&nbsp; 07703271515</font></div>",
-          "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">ئاگاداری کار</p>\n        <p class=\"name\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">وەستا زریان</p>\n    </div>\n                \n                \n                \n            "
-        },
-        {
           "no": "8653",
           "date": "2026/11/24",
           "work": "کاری ئەلەمنیۆم",
@@ -24028,10 +24018,24 @@
       "deleteNote": "دراندم، پارەی سولفەم تیا کەم نەکرد",
       "deletedAt": "2026-12-29T06:51:38.390Z",
       "deletedDate": "2026/12/29"
+    },
+    {
+      "person": "زریان عادل غالب",
+      "no": "8652",
+      "date": "2026/11/24",
+      "work": "کاری ئەلەمنیۆم",
+      "homes": [
+        "173"
+      ],
+      "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری&nbsp;</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئ</font><span style=\"font-size: x-large;\">ێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (دەرگا و پەنجەرە)</span><div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">خانووی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(173)</span></bdi>‏، کارکردن بە گۆترە</font></li></ul></div></div></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(2,500$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: زریان عادل غالب&nbsp; 07703271515</font></div>",
+      "signaturesHtml": "<div class=\"title-and-name-box\">\n        <p class=\"title\">ئاگاداری کار</p>\n        <p class=\"name\">ئەندازیار فریاد</p>\n    </div><div class=\"title-and-name-box\">\n        <p class=\"title\">ناوی وەستا</p>\n        <p class=\"name\">وەستا زریان</p>\n    </div>\n                \n                \n                \n            ",
+      "deleteNote": "دراندم، ناوی کاک فریادم گۆری بۆ کاک وریا",
+      "deletedAt": "2026-12-30T12:08:29.253Z",
+      "deletedDate": "2026/12/30"
     }
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-30T12:06:54.421Z",
+  "lastUpdated": "2026-12-30T12:08:32.542Z",
   "lastUpdatedFormatted": "2026/12/30"
 }
