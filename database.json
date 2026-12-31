@@ -12288,9 +12288,19 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (تەئسیس ئاو و ئاوەڕۆ).</font></div><div><font size=\"5\"><br></font></div><div><ul><li><font size=\"5\">بەستنی گیزەر بۆ مزگەوت + ڕاکێشانی ئاوی سارد بۆ گیزەر</font></li><li><font size=\"5\">خانووی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(70)</span></bdi>‏، گۆرینی خەڵاتی مەغسەلە</font></li></ul></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە:&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(75,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: سۆران حەوێز احمد&nbsp; &nbsp;07748052848</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازایار هیمداد</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا سۆران</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "9088",
+          "date": "2026/12/31",
+          "work": "فینیشینگ",
+          "homes": [
+            "73"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;پسووڵەی پارە</font><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">بەستنی حەمام و تەوالێت<br></font><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">خانوی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(73)</span></bdi>‏</font></div><div><font size=\"5\">بری پارە:&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(75,000 دینار)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: سۆران حەوێز احمد&nbsp; 07748052848</font></div></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك سەرباز</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا سۆران</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "9081",
+      "lastReceiptNo": "9088",
       "works": [
         "کاری بۆری",
         "فینیشینگ"
@@ -23736,7 +23746,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9088,
+  "currentReceiptNo": 9089,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -24074,6 +24084,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2026-12-31T11:15:27.841Z",
+  "lastUpdated": "2026-12-31T11:18:04.251Z",
   "lastUpdatedFormatted": "2026/12/31"
 }
