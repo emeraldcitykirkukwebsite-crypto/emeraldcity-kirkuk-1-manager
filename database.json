@@ -18029,9 +18029,19 @@
           ],
           "html": "<div><font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هاڵساین بە وەرگرتنی کاری (فۆگە, فلین)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">لە خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(165)</span></bdi>‏</font></div><div><br></div><div><font size=\"5\">کۆی گشتی بری پارە ‏ ‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(2,000$)</span></bdi>‏&nbsp;</font></div><div><span style=\"font-size: x-large;\">ناو: یوسف سمیر ابراهیم 07703332667</span><font size=\"5\"></font></div><div><br></div></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی مقاول</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">یوسف سەمیر</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "9096",
+          "date": "2027/01/02",
+          "work": "فۆگە",
+          "homes": [
+            "150"
+          ],
+          "html": "<div><font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هاڵساین بە وەرگرتنی کاری (فۆگە, فلین)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">لە خانوی ژمارە ‏<bdi dir=\"ltr\"><span class=\"home\">(150)</span></bdi>‏</font></div><div><br></div><div><font size=\"5\">کۆی گشتی بری پارە ‏ ‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(2,000$)</span></bdi>‏&nbsp;</font></div><div><span style=\"font-size: x-large;\">ناو: یوسف سمیر ابراهیم 07703332667</span><font size=\"5\"></font></div><div><br></div></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار هندرێن</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی مقاول</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">یوسف سەمیر</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "9047",
+      "lastReceiptNo": "9096",
       "works": [
         "کاری مەغریبی",
         "فۆگە",
@@ -23794,7 +23804,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9096,
+  "currentReceiptNo": 9097,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -24160,6 +24170,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2027-01-02T06:25:39.848Z",
+  "lastUpdated": "2027-01-02T07:39:06.516Z",
   "lastUpdatedFormatted": "2027/01/02"
 }
