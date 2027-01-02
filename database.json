@@ -18059,9 +18059,19 @@
           ],
           "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هاڵساین بە وەرگرتنی کاری (دانانی بلۆك)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">لە خانوی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(52)</span></bdi>‏، قاتی یەکەم، (4000) بلۆك، بری پارە بۆ (1000) بلۆك (400،000 دینار)</font></div><div><br></div><div><br></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,600,000 دینار)</span></bdi>‏&nbsp;</font></div><div><span style=\"font-size: x-large;\">ناو: یوسف سمیر ابراهیم 07703332667&nbsp;‏</span></div><div><br></div><div><font size=\"5\">زەرعەکەی ئەندازیار کەیوان کردۆتی</font></div>",
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار کەیوان</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی مقاول</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">یوسف سەمیر</p>\n    </div>\n                \n                \n                \n            "
+        },
+        {
+          "no": "9101",
+          "date": "2027/01/02",
+          "work": "کاری بلۆك",
+          "homes": [
+            "46"
+          ],
+          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکو لیژنەی هەڵسەنگاندن هاڵساین بە وەرگرتنی کاری (دانانی بلۆك)</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">لە خانوی ژمارە&nbsp;‏<bdi dir=\"ltr\"><span class=\"home\">(46)</span></bdi>‏، قاتی دووەم، (4000) بلۆك، بری پارە بۆ (1000) بلۆك (400،000 دینار)</font></div><div><br></div><div><br></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(1,600,000 دینار)</span></bdi>‏&nbsp;</font></div><div><span style=\"font-size: x-large;\">ناو: یوسف سمیر ابراهیم 07703332667&nbsp;‏</span></div><div><br></div><div><font size=\"5\">زەرعەکەی ئەندازیار کەیوان کردۆتی</font></div>",
+          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کار</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">ئەندازیار کەیوان</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی مقاول</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">یوسف سەمیر</p>\n    </div>\n                \n                \n                \n            "
         }
       ],
-      "lastReceiptNo": "9099",
+      "lastReceiptNo": "9101",
       "works": [
         "کاری مەغریبی",
         "فۆگە",
@@ -23845,7 +23855,7 @@
     "کاشی میکانیکی",
     "کاری شاب"
   ],
-  "currentReceiptNo": 9101,
+  "currentReceiptNo": 9102,
   "deletedReceipts": [
     {
       "person": "وەسڵی گشتی بۆ پرۆژە",
@@ -24211,6 +24221,6 @@
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2027-01-02T08:48:11.010Z",
+  "lastUpdated": "2027-01-02T08:48:48.799Z",
   "lastUpdatedFormatted": "2027/01/02"
 }
