@@ -2457,14 +2457,6 @@
           "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ئاگاداری کارەکە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">کاك همداد</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا علی</p>\n    </div>\n                \n                \n                \n            "
         },
         {
-          "no": "9102",
-          "date": "2027/01/02",
-          "work": "کاری مەغریبی",
-          "homes": [],
-          "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکوو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (مەغریبی).</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کارکردنی بۆردیکسی بالکونی واجیهە (16م<sup>٢</sup>)، بری پارە بۆ هەر مەترێك (15$)</font></div><div><br></div><div><br></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(240$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: علی حسن فارس&nbsp; &nbsp;07502012067&nbsp; 07804663366</font></div><div><font size=\"5\"><br></font></div><div><br></div>",
-          "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا علی</p>\n    </div>\n                \n                \n                \n            "
-        },
-        {
           "no": "9103",
           "date": "2027/01/02",
           "work": "کاری مەغریبی",
@@ -24239,10 +24231,22 @@
       "deleteNote": "دراندم، خانووی ژمارە 46 بۆۆ نەک 44",
       "deletedAt": "2027-01-02T08:49:07.211Z",
       "deletedDate": "2027/01/02"
+    },
+    {
+      "person": "علی حسن فارس",
+      "no": "9102",
+      "date": "2027/01/02",
+      "work": "کاری مەغریبی",
+      "homes": [],
+      "html": "<font size=\"5\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;بۆ بەشی هونەری</font><div><font size=\"5\"><br></font></div><div><font size=\"5\">ئێمە وەکوو لیژنەی هەڵسەنگاندن هەڵساین بە وەرگرتنی کاری (مەغریبی).</font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کارکردنی بۆردیکسی بالکونی واجیهە (16م<sup>٢</sup>)، بری پارە بۆ هەر مەترێك (15$)</font></div><div><br></div><div><br></div><div><font size=\"5\"><br></font></div><div><font size=\"5\"><br></font></div><div><font size=\"5\">کۆی گشتی بری پارە&nbsp;&nbsp;‏&nbsp;‏<bdi dir=\"rtl\"><span class=\"money-counting\">(240$)</span></bdi>‏&nbsp;</font></div><div><font size=\"5\">ناو: علی حسن فارس&nbsp; &nbsp;07502012067&nbsp; 07804663366</font></div><div><font size=\"5\"><br></font></div><div><br></div>",
+      "signaturesHtml": "<div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">چێککردنەوە</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">مدیر موقع ئەندازیار هانا</p>\n    </div><div class=\"title-and-name-box\" style=\"min-width: 156px; padding-left: 3px; padding-right: 3px;\">\n        <p class=\"title\" style=\"font-size: 14.7px;\">ناوی وەستا</p>\n        <p class=\"name\" style=\"font-size: 17.6px;\">وەستا علی</p>\n    </div>\n                \n                \n                \n            ",
+      "deleteNote": "ژمارەی خانووم تیا زیاد کرد",
+      "deletedAt": "2027-01-02T10:46:03.937Z",
+      "deletedDate": "2027/01/02"
     }
   ],
   "announcement": "TEst",
   "systemNote": "TEst",
-  "lastUpdated": "2027-01-02T10:45:31.253Z",
+  "lastUpdated": "2027-01-02T10:46:07.165Z",
   "lastUpdatedFormatted": "2027/01/02"
 }
